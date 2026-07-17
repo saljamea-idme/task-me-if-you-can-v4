@@ -1,0 +1,7 @@
+# Netlify configuration for Task Me If You Can (with shared leaderboard).
+# Static files are served from the site root; the leaderboard function lives in
+# netlify/functions and is exposed at /api/leaderboard (see the function file).
+
+[build]
+  publish = "."
+  functions = "netlify/functions"

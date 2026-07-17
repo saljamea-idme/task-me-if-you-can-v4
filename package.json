@@ -1,0 +1,10 @@
+{
+  "name": "task-me-if-you-can",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Task Me If You Can — endless runner with a shared Netlify Blobs leaderboard.",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
